@@ -1,0 +1,11 @@
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\bin\Debug\Lanuage Translator.exe.config
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\bin\Debug\Lanuage Translator.exe
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\bin\Debug\Lanuage Translator.pdb
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\obj\Debug\Lanuage Translator.csproj.AssemblyReference.cache
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\obj\Debug\Lanuage_Translator.Form1.resources
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\obj\Debug\Lanuage_Translator.Properties.Resources.resources
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\obj\Debug\Lanuage Translator.csproj.GenerateResource.cache
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\obj\Debug\Lanuage Translator.csproj.CoreCompileInputs.cache
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\obj\Debug\Lanuage Translator.exe
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\obj\Debug\Lanuage Translator.pdb
+C:\Users\s123784\source\repos\Lanuage Translator\Lanuage Translator\obj\Debug\Lanuage Translator.exe.config
